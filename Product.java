@@ -1,4 +1,4 @@
-package mystore.mystorecodes;
+package mystore;
 
 public class Product {
     private String name;
