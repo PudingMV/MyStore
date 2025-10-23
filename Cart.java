@@ -1,4 +1,4 @@
-package mystore.mystorecodes;
+package mystore;
 
 import java.util.ArrayList;
 import java.util.List;
